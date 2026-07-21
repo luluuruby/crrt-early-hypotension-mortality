@@ -1,0 +1,26 @@
+﻿Characteristic,No MAP <65 mmHg (n=924),Transient MAP <65 mmHg (n=401),Recurrent MAP <65 mmHg (n=709),"Missing, n",Max absolute SMD
+"Age, years","63.6 (51.9, 72.8)","66.0 (56.0, 75.0)","65.4 (54.1, 76.0)",0,0.20
+Male sex,572 (61.9%),235 (58.6%),423 (59.7%),0,0.07
+ICU type,NOT_AVAILABLE,NOT_AVAILABLE,NOT_AVAILABLE,NOT_AVAILABLE,NOT_AVAILABLE
+Admission type,NOT_AVAILABLE,NOT_AVAILABLE,NOT_AVAILABLE,NOT_AVAILABLE,NOT_AVAILABLE
+Sepsis,770 (83.3%),343 (85.5%),580 (81.8%),0,0.10
+Mechanical ventilation at CRRT initiation,700 (75.8%),314 (78.3%),546 (77.0%),0,0.06
+Vasopressor use at CRRT initiation,523 (56.6%),271 (67.6%),482 (68.0%),0,0.23
+"Maximum norepinephrine dose, pre-T0 6 h","0.0 (0.0, 0.2)","0.1 (0.0, 0.3)","0.1 (0.0, 0.3)",0,0.07
+"Lactate before T0, mmol/L","2.0 (1.3, 4.1)","2.3 (1.5, 5.0)","3.2 (1.7, 8.9)",267,0.50
+pH before T0,"7.3 (7.2, 7.4)","7.3 (7.2, 7.4)","7.3 (7.2, 7.3)",52,0.42
+"Creatinine before T0, mg/dL","3.8 (2.7, 5.1)","3.7 (2.7, 4.8)","3.6 (2.7, 4.9)",28,0.09
+"BUN before T0, mg/dL","63.0 (41.0, 94.0)","65.0 (39.0, 99.0)","64.0 (41.0, 94.0)",29,0.06
+"Urine output before T0, mL/24 h","300.0 (95.0, 872.5)","300.5 (114.5, 770.2)","206.0 (60.5, 575.0)",160,0.27
+Strict pre-T0 SOFA score,"11.0 (8.0, 13.0)","11.0 (8.0, 13.0)","11.0 (9.0, 14.0)",9,0.19
+"Nearest MAP before T0, mmHg","76.0 (70.0, 85.0)","72.0 (67.0, 78.0)","65.0 (60.0, 71.0)",19,1.10
+"Minimum MAP from -1 h to 0 h, mmHg","76.0 (70.0, 84.0)","71.0 (66.0, 77.0)","64.0 (58.8, 70.0)",19,1.20
+Mean/minimum MAP from -6 h to 0 h,NOT_AVAILABLE,NOT_AVAILABLE,NOT_AVAILABLE,NOT_AVAILABLE,NOT_AVAILABLE
+CRRT modality in 0-6 h: CVVH,27 (2.9%),12 (3.0%),16 (2.3%),0,0.05
+CRRT modality in 0-6 h: CVVHD,27 (2.9%),15 (3.7%),16 (2.3%),0,0.09
+CRRT modality in 0-6 h: CVVHDF,861 (93.2%),371 (92.5%),667 (94.1%),0,0.06
+CRRT modality in 0-6 h: unknown/mixed,9 (1.0%),3 (0.7%),10 (1.4%),0,0.06
+Multiple CRRT modality flag in 0-6 h,1 (0.1%),1 (0.2%),2 (0.3%),0,0.04
+"Median hourly patient fluid removal in 0-6 h, mL/h","325.0 (210.0, 425.0)","300.0 (188.8, 400.0)","300.0 (160.0, 391.2)",29,0.26
+"Ultrafiltrate output in 0-6 h, mL","1803.0 (1196.0, 2389.2)","1667.0 (1079.0, 2276.0)","1632.0 (942.5, 2203.5)",70,0.23
+Validated CRRT dose,NOT_AVAILABLE,NOT_AVAILABLE,NOT_AVAILABLE,NOT_AVAILABLE,NOT_AVAILABLE

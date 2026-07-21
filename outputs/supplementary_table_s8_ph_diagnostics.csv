@@ -1,0 +1,18 @@
+﻿term,chi-square,p value,p value display,notes
+age,1.2366797599964099,0.2661119058377772,0.266,Schoenfeld residual proportional-hazards test; rank time transform.
+baseline_map_last,1.3471090523058917,0.24578415268074877,0.246,Schoenfeld residual proportional-hazards test; rank time transform.
+baseline_max_norepinephrine_dose_pre_t0_6h,0.5046987577264027,0.4774427726310264,0.477,Schoenfeld residual proportional-hazards test; rank time transform.
+baseline_min_map_pre1h,2.249287607459029,0.13367592994435942,0.134,Schoenfeld residual proportional-hazards test; rank time transform.
+baseline_vasopressor_use,1.8524244606042013,0.17350167834113273,0.174,Schoenfeld residual proportional-hazards test; rank time transform.
+charlson_comorbidity_index,0.537301984685346,0.4635530272942586,0.464,Schoenfeld residual proportional-hazards test; rank time transform.
+creatinine_pre_t0,0.4726712222038498,0.49176084142527465,0.492,Schoenfeld residual proportional-hazards test; rank time transform.
+gender_male,1.0635892279348467,0.30239799052234617,0.302,Schoenfeld residual proportional-hazards test; rank time transform.
+invasive_ventilation_pre_t0,3.8281599257368137,0.050398232625513344,0.050,Schoenfeld residual proportional-hazards test; rank time transform.
+lactate_pre_t0,14.844951079040673,0.00011672009830333369,<0.001,Schoenfeld residual proportional-hazards test; rank time transform.
+pattern_low65_1,0.4213486688679317,0.5162648507684807,0.516,Schoenfeld residual proportional-hazards test; rank time transform.
+pattern_low65_2,13.11684436958627,0.000292652557376474,<0.001,Schoenfeld residual proportional-hazards test; rank time transform.
+ph_pre_t0,12.48061479389607,0.00041119684586386047,<0.001,Schoenfeld residual proportional-hazards test; rank time transform.
+sepsis_flag,0.07155644143599425,0.7890839387021611,0.789,Schoenfeld residual proportional-hazards test; rank time transform.
+sofa_pre_t0,1.758253673720433,0.18484248595355293,0.185,Schoenfeld residual proportional-hazards test; rank time transform.
+urine_output_pre_t0_24h,0.6780907784716012,0.41024493389306305,0.410,Schoenfeld residual proportional-hazards test; rank time transform.
+global,56.463581803671765,2.0397583167679767e-06,<0.001,Global test approximated by summing 16 term-level chi-square statistics.

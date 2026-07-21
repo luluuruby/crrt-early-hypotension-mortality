@@ -1,0 +1,9 @@
+file,status,details
+python/revision_bmc_nephrology/task6_final_strict_SOFA_refresh_20260709_2113/task6_reproducible_script.sql,PASS,nonempty; no template marker or absolute path
+python/revision_bmc_nephrology/task7_strict_SOFA_remaining_refresh_20260709_2125/task7_reproducible_script.sql,PASS,nonempty; no template marker or absolute path
+python/SCI_Workflow-V2/SCI_Workflow/studies/crrt_early_hypotension_28d_mortality/01_extraction/versions/v1/sql/00_cohort.sql,PASS,nonempty; no template marker or absolute path
+python/SCI_Workflow-V2/SCI_Workflow/studies/crrt_early_hypotension_28d_mortality/01_extraction/versions/v1/sql/01_prequery_rrt_counts.sql,PASS,nonempty; no template marker or absolute path
+python/SCI_Workflow-V2/SCI_Workflow/studies/crrt_early_hypotension_28d_mortality/01_extraction/versions/v1/sql/02_prequery_map_completeness.sql,PASS,nonempty; no template marker or absolute path
+python/SCI_Workflow-V2/SCI_Workflow/studies/crrt_early_hypotension_28d_mortality/01_extraction/versions/v1/sql/03_esrd_exclusion_impact.sql,PASS,nonempty; no template marker or absolute path
+python/SCI_Workflow-V2/SCI_Workflow/studies/crrt_early_hypotension_28d_mortality/01_extraction/versions/v1/sql/04_prequery_event_counts.sql,PASS,nonempty; no template marker or absolute path
+python/SCI_Workflow-V2/SCI_Workflow/studies/crrt_early_hypotension_28d_mortality/01_extraction/versions/v1/sql/05_cohort_candidates.sql,PASS,nonempty; no template marker or absolute path

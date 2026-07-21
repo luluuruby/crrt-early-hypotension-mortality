@@ -1,0 +1,4 @@
+﻿Analysis,N,Events,"Transient MAP <65 mmHg vs no MAP <65 mmHg, adjusted OR (95% CI)","Recurrent MAP <65 mmHg vs no MAP <65 mmHg, adjusted OR (95% CI)",Ordinal OR per category (95% CI),P value for ordinal trend,Method note
+Primary analysis: median imputation plus missingness indicators,2034,1126,1.40 (1.08-1.81),2.04 (1.60-2.61),1.43 (1.26-1.61),<0.001,Median imputation plus covariate-specific missingness indicators; strict SOFA.
+Complete-case analysis,1619,921,1.46 (1.10-1.94),2.46 (1.86-3.26),1.56 (1.36-1.79),<0.001,Complete-case deletion for records with missing adjusted-model covariates; strict SOFA.
+MICE multiple imputation (m = 50),2034,1126,1.38 (1.07-1.78),2.02 (1.58-2.59),1.42 (1.25-1.60),<0.001,"MICE with the full substantive Model3A covariate set in every outcome model; m=50, initial burn-in=20 cycles, n_skip=3 (4 cycles between retained analyses), k_pmm=20, seed=20260508; outcome and exposure not imputed; Rubin's rules; strict SOFA."

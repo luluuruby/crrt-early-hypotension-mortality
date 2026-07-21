@@ -1,0 +1,7 @@
+﻿esrd_chronic_dialysis_dx,exposure_group,n,events,crude_mortality_pct,lactate_pre_t0_missing_n,ph_pre_t0_missing_n,creatinine_pre_t0_missing_n,urine_output_pre_t0_24h_missing_n,sofa_pre_t0_missing_n,baseline_map_last_missing_n,baseline_min_map_pre1h_missing_n
+0,no MAP <65,922,405,43.926247288503255,133,21,10,57,5,9,9
+0,transient MAP <65,400,226,56.49999999999999,50,16,9,29,3,4,4
+0,recurrent MAP <65,709,495,69.81664315937941,84,15,9,74,1,6,6
+1,no MAP <65,232,87,37.5,49,9,3,104,3,4,4
+1,transient MAP <65,106,45,42.45283018867924,22,5,0,50,1,2,2
+1,recurrent MAP <65,196,91,46.42857142857143,44,15,2,98,1,4,4

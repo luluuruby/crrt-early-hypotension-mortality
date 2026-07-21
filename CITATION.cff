@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or its aggregate validation outputs, please cite this repository and the associated manuscript."
+title: "Recurrent early hypotension after continuous renal replacement therapy initiation and 28-day mortality: reproducibility code and aggregate outputs"
+type: software
+version: "submission-2026-07-21"
+date-released: 2026-07-21
+repository-code: "https://github.com/luluuruby/crrt-early-hypotension-mortality"
+authors:
+  - family-names: Liu
+    given-names: Lu
+    email: luluuruby@gmail.com
+  - family-names: Yuan
+    given-names: Yang
+  - family-names: Zhu
+    given-names: Ming
+  - family-names: Yang
+    given-names: He-Ying
+  - family-names: Nian
+    given-names: Shi-Yan
+  - family-names: Wu
+    given-names: Yu-Juan
+  - family-names: Tao
+    given-names: Ya-Di
+  - family-names: Wang
+    given-names: Yu-Zhu
+abstract: "Public code and non-patient-level frozen aggregate outputs for a MIMIC-IV v3.1 landmark cohort study of recurrent early hypotension after CRRT initiation and 28-day mortality."

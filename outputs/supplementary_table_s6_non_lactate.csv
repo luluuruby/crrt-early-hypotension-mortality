@@ -1,0 +1,19 @@
+analysis,contrast,N,events,adjusted_OR,95% CI,p_value,SOFA_definition,notes
+Baseline MAP restriction: nearest pre-T0 MAP >=65 mmHg,transient MAP <65 mmHg vs no MAP <65 mmHg,1554,812,1.3377152444720648,1.01-1.76,0.039,strict pre-T0 SOFA endtime <= T0,Original S6 restriction.
+Baseline MAP restriction: nearest pre-T0 MAP >=65 mmHg,recurrent MAP <65 mmHg vs no MAP <65 mmHg,1554,812,2.121705315138625,1.59-2.83,<0.001,strict pre-T0 SOFA endtime <= T0,Original S6 restriction.
+Pre-T0 MAP nadir restriction: minimum MAP >=60 mmHg,transient MAP <65 mmHg vs no MAP <65 mmHg,1767,950,1.3225862451609793,1.02-1.72,0.037,strict pre-T0 SOFA endtime <= T0,Original S6 restriction.
+Pre-T0 MAP nadir restriction: minimum MAP >=60 mmHg,recurrent MAP <65 mmHg vs no MAP <65 mmHg,1767,950,2.0211540990802526,1.55-2.63,<0.001,strict pre-T0 SOFA endtime <= T0,Original S6 restriction.
+MAP data-density restriction: >=3 observed MAP hour bins,transient MAP <65 mmHg vs no MAP <65 mmHg,2024,1124,1.3998195103677231,1.08-1.81,0.010,strict pre-T0 SOFA endtime <= T0,Original S6 restriction.
+MAP data-density restriction: >=3 observed MAP hour bins,recurrent MAP <65 mmHg vs no MAP <65 mmHg,2024,1124,2.019982810349352,1.58-2.59,<0.001,strict pre-T0 SOFA endtime <= T0,Original S6 restriction.
+Baseline vasopressor use: 0,transient MAP <65 mmHg vs no MAP <65 mmHg,758,355,1.6413224761531697,1.05-2.57,0.030,strict pre-T0 SOFA endtime <= T0,Original S6 exploratory subgroup.
+Baseline vasopressor use: 0,recurrent MAP <65 mmHg vs no MAP <65 mmHg,758,355,2.3068826983077315,1.53-3.49,<0.001,strict pre-T0 SOFA endtime <= T0,Original S6 exploratory subgroup.
+Baseline vasopressor use: 1,transient MAP <65 mmHg vs no MAP <65 mmHg,1276,771,1.256534501375733,0.91-1.73,0.160,strict pre-T0 SOFA endtime <= T0,Original S6 exploratory subgroup.
+Baseline vasopressor use: 1,recurrent MAP <65 mmHg vs no MAP <65 mmHg,1276,771,1.8857861451216524,1.38-2.58,<0.001,strict pre-T0 SOFA endtime <= T0,Original S6 exploratory subgroup.
+Sepsis: 0,transient MAP <65 mmHg vs no MAP <65 mmHg,341,173,1.4174312271950582,0.68-2.96,0.354,strict pre-T0 SOFA endtime <= T0,Original S6 exploratory subgroup.
+Sepsis: 0,recurrent MAP <65 mmHg vs no MAP <65 mmHg,341,173,2.401057747797422,1.26-4.57,0.008,strict pre-T0 SOFA endtime <= T0,Original S6 exploratory subgroup.
+Sepsis: 1,transient MAP <65 mmHg vs no MAP <65 mmHg,1693,953,1.3803603707754097,1.05-1.82,0.023,strict pre-T0 SOFA endtime <= T0,Original S6 exploratory subgroup.
+Sepsis: 1,recurrent MAP <65 mmHg vs no MAP <65 mmHg,1693,953,1.9810433654547477,1.51-2.60,<0.001,strict pre-T0 SOFA endtime <= T0,Original S6 exploratory subgroup.
+Invasive ventilation: 0,transient MAP <65 mmHg vs no MAP <65 mmHg,474,225,1.265509299217025,0.71-2.27,0.428,strict pre-T0 SOFA endtime <= T0,Original S6 exploratory subgroup.
+Invasive ventilation: 0,recurrent MAP <65 mmHg vs no MAP <65 mmHg,474,225,1.8830127086120432,1.11-3.18,0.018,strict pre-T0 SOFA endtime <= T0,Original S6 exploratory subgroup.
+Invasive ventilation: 1,transient MAP <65 mmHg vs no MAP <65 mmHg,1560,901,1.4009539597371996,1.05-1.87,0.023,strict pre-T0 SOFA endtime <= T0,Original S6 exploratory subgroup.
+Invasive ventilation: 1,recurrent MAP <65 mmHg vs no MAP <65 mmHg,1560,901,2.130050743409512,1.60-2.84,<0.001,strict pre-T0 SOFA endtime <= T0,Original S6 exploratory subgroup.

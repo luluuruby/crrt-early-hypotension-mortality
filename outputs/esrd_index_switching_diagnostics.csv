@@ -1,0 +1,2 @@
+﻿main_non_esrd_reproduced,affected_subject_n,switching_from_non_esrd_to_esrd_index_n,switching_from_esrd_to_non_esrd_index_n,explanation
+no,3,3,0,"The standard expanded cohort removes the ESRD exclusion before selecting each patient's earliest valid CRRT initiation. Therefore, some patients with a locked non-ESRD main-cohort index can switch to an earlier ESRD/dialysis-code index."
