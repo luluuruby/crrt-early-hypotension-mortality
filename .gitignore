@@ -1,50 +1,8 @@
-# Credentials and local configuration
-.env
-.Renviron
-pgpass.conf
-credentials/
-secrets/
-
-# Patient-level and binary analytic data
-patient-level/
-patient_level/
-internal_only/
-INTERNAL_ONLY_*
-*.RData
-*.rds
-*.parquet
-*.feather
-*.pkl
-*.pickle
-*.db
-*.sqlite
-*.dump
-
-# Generated local intermediates
-**/outputs/patient_level_*
-**/outputs/*patient-level*
-**/outputs/*patient_level*
-**/INTERNAL_ONLY_*
-logs/
-log/
-temp/
-tmp/
-cache/
+.venv/
 __pycache__/
 *.py[cod]
-.pytest_cache/
-
-# Office and operating-system files
-~$*.docx
-~$*.xlsx
-~$*.pptx
-.DS_Store
-Thumbs.db
-
-# Submission material and archives
-*.docx
-*.pptx
-*.zip
-*.7z
-*.tar
-*.gz
+*.log
+.env
+data/
+input/
+reproduced_results/

@@ -1,9 +1,0 @@
-﻿Model,Contrast,N,Events,HR,95% CI,P value,p_value_numeric,SOFA_definition
-Unadjusted,transient MAP <65 mmHg vs no MAP <65 mmHg,2034,1126,1.4543523075756526,1.24-1.71,<0.001,6.4974473382796854e-06,not included
-Unadjusted,recurrent MAP <65 mmHg vs no MAP <65 mmHg,2034,1126,2.317248503410638,2.03-2.64,<0.001,7.145503731757256e-36,not included
-Demographic adjustment,transient MAP <65 mmHg vs no MAP <65 mmHg,2034,1126,1.4322744271563368,1.22-1.69,<0.001,1.651653533945586e-05,not included
-Demographic adjustment,recurrent MAP <65 mmHg vs no MAP <65 mmHg,2034,1126,2.285868669145953,2.00-2.61,<0.001,2.2307505835129677e-34,not included
-Clinical adjustment,transient MAP <65 mmHg vs no MAP <65 mmHg,2034,1126,1.30271377072005,1.11-1.54,0.002,0.001598983347368757,strict pre-T0 SOFA endtime <= T0
-Clinical adjustment,recurrent MAP <65 mmHg vs no MAP <65 mmHg,2034,1126,1.9234614986693537,1.68-2.20,<0.001,2.1971271156300316e-21,strict pre-T0 SOFA endtime <= T0
-Fully adjusted,transient MAP <65 mmHg vs no MAP <65 mmHg,2034,1126,1.2715634925220904,1.08-1.50,0.005,0.004705990797478173,strict pre-T0 SOFA endtime <= T0
-Fully adjusted,recurrent MAP <65 mmHg vs no MAP <65 mmHg,2034,1126,1.8072511838226974,1.56-2.10,<0.001,8.380787411748105e-15,strict pre-T0 SOFA endtime <= T0

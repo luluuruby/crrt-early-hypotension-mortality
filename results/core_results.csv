@@ -1,0 +1,16 @@
+section,contrast,n,events,estimate,lower_95_ci,upper_95_ci,unit
+cohort,Final 6-hour landmark cohort,2034,1126,2034,,,patients
+exposure,No MAP below 65 mmHg,924,405,924,,,patients
+exposure,Transient MAP below 65 mmHg,401,226,401,,,patients
+exposure,Recurrent MAP below 65 mmHg,709,495,709,,,patients
+adjusted_risk,No MAP below 65 mmHg,924,405,48.9,45.9,52.1,percent
+adjusted_risk,Transient MAP below 65 mmHg,401,226,56.2,51.7,60.6,percent
+adjusted_risk,Recurrent MAP below 65 mmHg,709,495,64.1,60.0,67.8,percent
+risk_difference,Transient versus no MAP below 65 mmHg,2034,1126,7.3,1.7,12.6,percentage_points
+risk_difference,Recurrent versus no MAP below 65 mmHg,2034,1126,15.2,9.8,20.3,percentage_points
+modified_poisson,Transient versus no MAP below 65 mmHg,2034,1126,1.18,1.06,1.32,risk_ratio
+modified_poisson,Recurrent versus no MAP below 65 mmHg,2034,1126,1.32,1.19,1.45,risk_ratio
+fully_adjusted_cox,Transient versus no MAP below 65 mmHg,2034,1126,1.27,1.08,1.50,hazard_ratio
+fully_adjusted_cox,Recurrent versus no MAP below 65 mmHg,2034,1126,1.81,1.56,2.10,hazard_ratio
+piecewise_cox,Recurrent landmark to day 7,2034,,2.09,1.74,2.52,hazard_ratio
+piecewise_cox,Recurrent day 7 to day 28,,,1.26,0.97,1.65,hazard_ratio

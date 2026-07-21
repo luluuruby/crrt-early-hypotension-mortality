@@ -1,7 +1,0 @@
-﻿model_type,interaction_term,estimate,95% CI if applicable,p value,warning/sparse-cell note,SOFA_definition
-modified Poisson subgroup esrd=0,transient MAP <65,1.181380722696653,1.06 to 1.32,0.0029882180206036064,,strict pre-T0 SOFA endtime <= T0
-modified Poisson subgroup esrd=0,recurrent MAP <65,1.3156268758508105,1.19 to 1.45,4.0429454373004865e-08,,strict pre-T0 SOFA endtime <= T0
-modified Poisson subgroup esrd=1,transient MAP <65,1.1463475077691863,0.88 to 1.50,0.3191789692509097,,strict pre-T0 SOFA endtime <= T0
-modified Poisson subgroup esrd=1,recurrent MAP <65,1.1591349358979597,0.90 to 1.49,0.24466731679410247,,strict pre-T0 SOFA endtime <= T0
-modified Poisson interaction,overall exposure-by-ESRD interaction,2.789788071564903,,0.24785929919244573,,strict pre-T0 SOFA endtime <= T0
-modified Poisson interaction,recurrent MAP <65 x ESRD,-0.19139938762419878,-0.42 to 0.03,0.09507440425485972,,strict pre-T0 SOFA endtime <= T0

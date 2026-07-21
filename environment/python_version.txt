@@ -1,7 +1,0 @@
-Run timestamp: 2026-07-16T21:10:17+08:00
-Python: 3.13.12
-Implementation: CPython
-Architecture: 64 bit
-Platform: Windows 11
-
-Local executable and dependency paths were removed from this public record.

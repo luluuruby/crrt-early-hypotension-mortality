@@ -1,5 +1,0 @@
-subgroup,contrast,N,events,adjusted_OR,CI_lower,CI_upper,p_value,global_interaction_p
-Observed pre-T0 lactate <2 mmol/L,Transient MAP <65 mmHg vs No MAP <65 mmHg,725,306,1.54666621578,1.0354927655,2.31018164755,0.0331436627606,0.479715502661
-Observed pre-T0 lactate <2 mmol/L,Recurrent MAP <65 mmHg vs No MAP <65 mmHg,725,306,2.17171671318,1.48980230251,3.16575794947,5.50367741188e-05,0.479715502661
-Observed pre-T0 lactate ≥2 mmol/L,Transient MAP <65 mmHg vs No MAP <65 mmHg,1042,703,1.45442328378,1.00977623697,2.09486717052,0.0441965185049,0.479715502661
-Observed pre-T0 lactate ≥2 mmol/L,Recurrent MAP <65 mmHg vs No MAP <65 mmHg,1042,703,2.80529645972,1.99816100451,3.93846552361,2.54062183383e-09,0.479715502661
