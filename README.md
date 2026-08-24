@@ -18,7 +18,7 @@ No patient-level data, identifiers, credentials, connection settings, or imputed
 
 ## Input
 
-`analysis.py` expects a local CSV containing one row per patient in the final 6-hour landmark cohort. Required variables are:
+`analysis.py` expects a local CSV containing one row per patient in the final 6-hour landmark cohort. Required variables are (`sepsis_flag` encodes strict pre-T0 sepsis):
 
 `pattern_low65_hourly`, `day_28_mortality`, `duration_days_from_landmark`, `event_28d_after_landmark`, `age`, `gender_male`, `charlson_comorbidity_index`, `invasive_ventilation_pre_t0`, `sepsis_flag`, `lactate_pre_t0`, `ph_pre_t0`, `creatinine_pre_t0`, `urine_output_pre_t0_24h`, `sofa_pre_t0`, `baseline_map_last`, `baseline_min_map_pre1h`, `baseline_vasopressor_use`, and `baseline_max_norepinephrine_dose_pre_t0_6h`.
 

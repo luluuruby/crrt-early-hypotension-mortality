@@ -308,7 +308,7 @@ def cox_models(data: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def piecewise_cox(data: pd.DataFrame, split_day: float = 7.0) -> pd.DataFrame:
+def piecewise_cox(data: pd.DataFrame, split_day: float = 6.75) -> pd.DataFrame:
     early = data.copy()
     early[EVENT] = ((early[EVENT] == 1) & (early[DURATION] <= split_day)).astype(int)
     early[DURATION] = np.minimum(early[DURATION], split_day).clip(
@@ -320,8 +320,8 @@ def piecewise_cox(data: pd.DataFrame, split_day: float = 7.0) -> pd.DataFrame:
     late[DURATION] = (late[DURATION] - split_day).clip(lower=1.0 / 1440.0)
 
     intervals = [
-        ("6-hour landmark to day 7", fit_cox(early, MODEL3_COVARS)),
-        ("day 7 to day 28", fit_cox(late, MODEL3_COVARS)),
+        ("6-hour landmark to day 7 after T0", fit_cox(early, MODEL3_COVARS)),
+        ("day 7 to day 28 after T0", fit_cox(late, MODEL3_COVARS)),
     ]
     labels = {
         "pattern_low65_1": "Transient versus no MAP below 65 mmHg",
